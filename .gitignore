@@ -1,1 +1,56 @@
+# Generated documentation (Doxygen)
 doc/build
+
+# Linux build output (linux/build/Makefile writes objects and the daemon to obj/)
+linux/build/obj/*
+!linux/build/obj/.dir
+*.o
+*.d
+*.a
+*.so
+*.so.*
+
+# Linux test program (linux/shm_test)
+linux/shm_test/shm_test
+
+# CMake out-of-source build directories and generated files
+/build/
+/windows/build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+compile_commands.json
+
+# Windows / Visual Studio build output
+*.exe
+*.dll
+*.lib
+*.exp
+*.ilk
+*.obj
+*.pdb
+*.idb
+*.pch
+*.sdf
+*.opensdf
+*.suo
+*.user
+*.aps
+*.ncb
+*.tlog
+*.log
+.vs/
+x64/
+Win32/
+Debug/
+Release/
+
+# Editor and OS files
+*.swp
+*~
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
