@@ -1,11 +1,5 @@
 # Generated documentation (Doxygen)
 doc/build/
 
-# CMake build directories and generated files
+# CMake out-of-source build directory
 /build/
-CMakeCache.txt
-CMakeFiles/
-cmake_install.cmake
-CTestTestfile.cmake
-install_manifest.txt
-compile_commands.json
