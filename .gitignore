@@ -1,1 +1,5 @@
-doc/build
+# Generated documentation (Doxygen)
+doc/build/
+
+# CMake out-of-source build directory
+/build/
